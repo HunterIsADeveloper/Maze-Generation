@@ -1,0 +1,38 @@
+.maze-cell {
+  width: 20px;
+  height: 20px;
+  border: 1px solid black;
+  box-sizing: border-box;
+  background-color: white;
+}
+
+.maze-cell.no-top-wall {
+  border-top: none;
+}
+
+.maze-cell.no-bottom-wall {
+  border-bottom: none;
+}
+
+.maze-cell.no-left-wall {
+  border-left: none;
+}
+
+.maze-cell.no-right-wall {
+  border-right: none;
+}
+
+.maze-cell.visited {
+  background-color: lightblue;
+}
+
+.maze-row {
+  display: flex;
+  line-height: 0; /* Remove any extra spacing */
+}
+
+/* Optional: Add container styling */
+.maze-container {
+  display: inline-block;
+  border: 2px solid black;
+}
