@@ -26,13 +26,36 @@
   background-color: lightblue;
 }
 
+.maze-cell.start-cell {
+  background-color: green !important;
+}
+
+.maze-cell.end-cell {
+  background-color: red !important;
+}
+
 .maze-row {
   display: flex;
   line-height: 0; /* Remove any extra spacing */
 }
 
-/* Optional: Add container styling */
+/* Add outer border for non-start/end cells on edges */
+.maze-row:first-child .maze-cell:not(.start-cell):not(.end-cell) {
+  border-top: 2px solid black;
+}
+
+.maze-row:last-child .maze-cell:not(.start-cell):not(.end-cell) {
+  border-bottom: 2px solid black;
+}
+
+.maze-cell:first-child:not(.start-cell):not(.end-cell) {
+  border-left: 2px solid black;
+}
+
+.maze-cell:last-child:not(.start-cell):not(.end-cell) {
+  border-right: 2px solid black;
+}
+
 .maze-container {
   display: inline-block;
-  border: 2px solid black;
 }

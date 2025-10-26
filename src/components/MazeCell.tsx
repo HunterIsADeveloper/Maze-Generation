@@ -8,6 +8,8 @@ const MazeCell = ({ cell }: MazeCellProps) => {
   const classNames = [
     'maze-cell',
     cell.hasVisited ? 'visited' : '',
+    cell.isStart ? 'start-cell' : '',
+    cell.isEnd ? 'end-cell' : '',
     !cell.hasTopWall ? 'no-top-wall' : '',
     !cell.hasBottomWall ? 'no-bottom-wall' : '',
     !cell.hasLeftWall ? 'no-left-wall' : '',

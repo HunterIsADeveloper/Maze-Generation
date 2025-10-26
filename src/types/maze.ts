@@ -4,6 +4,8 @@ export type Cell = {
   hasBottomWall: boolean;
   hasLeftWall: boolean;
   hasRightWall: boolean;
+  isStart: boolean;
+  isEnd: boolean;
   x: number;
   y: number;
 }
